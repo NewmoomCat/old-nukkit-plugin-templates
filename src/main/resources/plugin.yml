@@ -1,0 +1,7 @@
+name: example
+main: org.example.Main
+description: A example plugin for Nukkik "蘋果(Apple)派(Pie)"
+version: 1.0.0
+api: 1.0.0
+
+commands: #其余配置都跟PocketMine一致
